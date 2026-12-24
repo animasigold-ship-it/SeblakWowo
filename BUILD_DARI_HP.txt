@@ -1,0 +1,22 @@
+MEMBUAT APK SEBLAK WOWO HANYA DENGAN HP
+
+Proyek ini sudah dilengkapi GitHub Actions untuk membangun APK di server GitHub.
+
+LANGKAH:
+1. Buka https://github.com melalui browser HP dan login.
+2. Buat repository baru bernama SeblakWowo (atau gunakan repository kosong milik Anda).
+3. Upload seluruh isi ZIP ini ke repository, termasuk folder tersembunyi .github/workflows/android.yml.
+   Pastikan file build.gradle, settings.gradle, gradle.properties, folder app, dan folder .github ikut terunggah.
+4. Buka tab Actions pada repository.
+5. Pilih workflow "Build SEBLAK WOWO APK".
+6. Tekan tombol "Run workflow" jika belum berjalan otomatis setelah upload.
+7. Tunggu sampai workflow berstatus hijau (Success).
+8. Buka hasil workflow yang sukses, gulir ke bagian Artifacts, lalu unduh "Seblak-Wowo-APK".
+9. Ekstrak file ZIP hasil unduhan. Di dalamnya ada app-debug.apk.
+10. Ketuk app-debug.apk untuk memasang. Jika Android meminta izin, izinkan pemasangan aplikasi dari browser/File Manager yang digunakan.
+
+CATATAN:
+- Proses build berlangsung di server GitHub, bukan di HP, sehingga tidak perlu laptop atau Android Studio.
+- Repository dapat dibuat Private agar kode aplikasi tidak terlihat publik.
+- Jika workflow gagal, buka workflow tersebut, pilih job build, dan salin pesan error untuk diperbaiki.
+- APK ini adalah debug build. Belum ada tanda tangan rilis khusus untuk distribusi publik.
